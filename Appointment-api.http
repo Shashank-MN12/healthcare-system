@@ -1,0 +1,9 @@
+POST http://localhost:9090/api/appointments
+Content-Type: application/json
+
+{
+  "patientId": 1,
+  "doctorId": 1,
+  "appointmentDate": "2026-06-25",
+  "appointmentTime": "10:00 AM"
+}

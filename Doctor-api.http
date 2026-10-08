@@ -1,0 +1,9 @@
+POST http://localhost:9090/api/doctors
+Content-Type: application/json
+
+{
+  "doctorName": "Dr. Rajesh",
+  "specialization": "Cardiology",
+  "phone": "9876543211",
+  "email": "rajesh@hospital.com"
+}

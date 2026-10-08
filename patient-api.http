@@ -1,0 +1,10 @@
+DELETE http://localhost:9090/api/patients/1
+Content-Type: application/json
+
+{
+  "firstName": "Vishnu",
+  "lastName": "AN",
+  "gender": "Male",
+  "phone": "9999999999",
+  "email": "vishnu@gmail.com"
+}
